@@ -3,7 +3,8 @@
 The following APIs will be added into this release of Quark on Windows:
 * Fs
 * Path
-* Stream
+* Stream (Fs relies on this)
+* Buffer (Stream relies on this)
 
 # Container Implementation
 
