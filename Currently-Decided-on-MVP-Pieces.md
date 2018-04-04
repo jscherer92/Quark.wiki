@@ -16,10 +16,14 @@ _Empty_
 * Buffer (Stream relies on this)
 ##### Implemented in separate branch
  * buffer
+ * length
  * alloc()
  * allocUnsafe()
  * allocUnsafeSlow()
  * byteLength()
+ * compare()
+ * concat()
+ * equals()
 
 # Container Implementation
 
