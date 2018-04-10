@@ -1,19 +1,19 @@
 # Node Implementation
 
 The following APIs will be added into this release of Quark on Windows:
-* Fs
+### Fs
 ##### Implemented in separate branch
 _Empty_
 
-* Path
+### Path
 ##### Implemented in separate branch
 _Empty_
 
-* Stream (Fs relies on this)
+### Stream (Fs relies on this)
 ##### Implemented in separate branch
 _Empty_
 
-* Buffer (Stream relies on this)
+### Buffer (Stream relies on this)
 ##### Implemented in separate branch
  * buffer
  * length
