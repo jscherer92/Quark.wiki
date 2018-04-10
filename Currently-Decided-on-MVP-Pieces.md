@@ -24,6 +24,15 @@ _Empty_
  * compare()
  * concat()
  * equals()
+ * swap16()
+ * swap32()
+ * swap64()
+ * readDoubleBE()
+ * readFloatBE()
+ * readInt8()
+ * readInt16BE()
+ * readInt32BE()
+ * readIntBE()
 
 # Container Implementation
 
