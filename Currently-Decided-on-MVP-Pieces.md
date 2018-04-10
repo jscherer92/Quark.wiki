@@ -33,6 +33,16 @@ _Empty_
  * readInt16BE()
  * readInt32BE()
  * readIntBE()
+ * writeDoubleBE()
+ * writeFloatBE()
+ * writeInt8()
+ * writeInt16BE()
+ * writeInt32BE()
+ * writeIntBE()
+ * writeUInt8()
+ * writeUInt16BE()
+ * writeUInt32BE()
+ * writeUIntBE()
 
 # Container Implementation
 
