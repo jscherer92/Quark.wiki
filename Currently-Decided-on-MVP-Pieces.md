@@ -14,7 +14,7 @@ _Empty_
 _Empty_
 
 ### Buffer (Stream relies on this)
-##### Implemented in separate branch
+####### Unstable!
  * buffer
  * length
  * alloc()
@@ -23,26 +23,30 @@ _Empty_
  * byteLength()
  * compare()
  * concat()
+ * copy()
  * equals()
  * swap16()
  * swap32()
  * swap64()
- * readDoubleBE()
- * readFloatBE()
+ * readDoubleBE()/readDoubleLE()
+ * readFloatBE()/readFloatLE()
  * readInt8()
- * readInt16BE()
- * readInt32BE()
+ * readInt16BE()/readInt16LE()
+ * readInt32BE()/readInt32LE()
  * readIntBE()
- * writeDoubleBE()
- * writeFloatBE()
+ * write()
+ * writeDoubleBE()/writeDoubleLE()
+ * writeFloatBE()/writeFloatLE()
  * writeInt8()
- * writeInt16BE()
- * writeInt32BE()
+ * writeInt16BE()/writeInt16LE()
+ * writeInt32BE()/writeInt32LE()
  * writeIntBE()
  * writeUInt8()
- * writeUInt16BE()
- * writeUInt32BE()
+ * writeUInt16BE()/writeUInt16LE()
+ * writeUInt32BE()/writeUInt32LE()
  * writeUIntBE()
+
+This is at a good point that I will be moving onto the Stream interface. This will test the code that I need. Other pieces will be implemented later on. Some of them in pure JavaScript.
 
 # Container Implementation
 
