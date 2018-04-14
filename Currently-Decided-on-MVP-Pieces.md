@@ -13,6 +13,10 @@ _Empty_
 ##### Implemented in separate branch
 _Empty_
 
+### EventEmitter (Stream relies on this)
+##### Implemented in separate branch
+_Empty_
+
 ### Buffer (Stream relies on this)
 ####### Unstable!
  * buffer
