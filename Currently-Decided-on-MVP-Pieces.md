@@ -15,7 +15,12 @@ _Empty_
 
 ### EventEmitter (Stream relies on this)
 ##### Implemented in separate branch
-_Empty_
+ * defaultMaxListeners
+ * addListener()
+ * eventNames()
+ * getMaxListeners()
+ * listenerCount()
+ * setMaxListeners()
 
 ### Buffer (Stream relies on this)
 ####### Unstable!
