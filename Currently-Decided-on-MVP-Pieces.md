@@ -21,6 +21,8 @@ _Empty_
  * getMaxListeners()
  * listenerCount()
  * setMaxListeners()
+ * emit()
+ * listeners()
 
 ### Buffer (Stream relies on this)
 ####### Unstable!
