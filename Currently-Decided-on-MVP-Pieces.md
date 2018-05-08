@@ -11,7 +11,9 @@ _Empty_
 
 ### Stream (Fs relies on this)
 ##### Implemented in separate branch
-_Empty_
+ * WriteableStream
+ 1. cork()
+ 2. uncork()
 
 ### EventEmitter (Stream relies on this)
 ##### Unstable!
